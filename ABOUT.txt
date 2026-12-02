@@ -1,0 +1,9 @@
+Put real movie poster images in this folder (.jpg).
+File name = movie name in small letters with dashes:
+  inception.jpg
+  the-dark-knight.jpg
+  3-idiots.jpg
+  mad-max-fury-road.jpg
+  paddington-2.jpg
+If a poster file is missing, the site uses the TMDB poster (if you added your key in index.html) or draws a colorful poster.
+Use posters you have the right to use (official press kits, or your own images).
